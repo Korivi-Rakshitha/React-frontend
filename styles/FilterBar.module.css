@@ -1,0 +1,90 @@
+.filterBar {
+  background-color: white;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 1400px;
+  margin: 0 auto;
+  overflow-x: auto;
+}
+
+.filterButtons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filterButton {
+  padding: 10px 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: white;
+  color: #333;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.filterButton:hover {
+  border-color: #14b8a6;
+  color: #14b8a6;
+}
+
+.filterButton.active {
+  background-color: #14b8a6;
+  color: white;
+  border-color: #14b8a6;
+}
+
+.clearAll {
+  color: #666;
+  font-size: 0.9rem;
+  padding: 8px 12px;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.clearAll:hover {
+  color: #14b8a6;
+}
+
+@media (max-width: 768px) {
+  .filterBar {
+    padding: 12px 16px;
+    flex-wrap: wrap;
+  }
+
+  .filterButtons {
+    gap: 8px;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .filterButton {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+
+  .clearAll {
+    font-size: 0.85rem;
+    padding: 6px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .filterButtons {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 4px;
+  }
+
+  .filterButton {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+}
+
